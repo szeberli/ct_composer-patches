@@ -8,15 +8,9 @@
         },
         "drupal/themable_forms": {
           "nvalidArgumentException: title is an invalid render array key. Value should be an array but got a string": "https://www.drupal.org/files/issues/2024-07-04/themable_forms-nvalidArgumentException-3459105.patch"
-        },
-        "drupal/responsive_menu": {
-          "nUncaught TypeError: Drupal.toolbar is undefined": "https://www.drupal.org/files/issues/2023-11-29/3404945-2.patch"
-        },
+        }
         "drupal/field_formatter_class":{
             "WSOD: Call to undefined method ...::getEntity()": "https://git.drupalcode.org/project/field_formatter_class/-/merge_requests/10.diff"
-        },
-        "drupal/field_css":{
-            "Fix NULL route name + safe matching in CssFormatter": "https://raw.githubusercontent.com/szeberli/ct_composer-patches/refs/heads/main/field_css-route-name-null-safe.patch"
         }
     }
 }
