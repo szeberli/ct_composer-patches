@@ -11,9 +11,6 @@
         },
         "drupal/audiofield": {
             "D10 compatibility fixes": "https://www.drupal.org/files/issues/2026-11-11/3494200-40-audiofield-d11-compatibility.patch"
-        },
-        "drupal/imagefield_tokens": {
-            "#3607919: Drupal 11.4 compatibility": "https://git.drupalcode.org/project/imagefield_tokens/-/merge_requests/7.diff"
         }
     }
 }
