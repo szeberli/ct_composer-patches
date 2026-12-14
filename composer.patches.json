@@ -11,6 +11,9 @@
         },
         "drupal/audiofield": {
             "D10 compatibility fixes": "https://www.drupal.org/files/issues/2026-11-11/3494200-40-audiofield-d11-compatibility.patch"
+        },
+        "drupal/core": {
+          "#3612050 - Fix ParamConverter compatibility with removed lazy service proxies in Drupal 11.4 and later": "https://www.drupal.org/files/issues/2026-08-12/3612050-paramconverter-invalid-argument-workaround.patch"
         }
     }
 }
