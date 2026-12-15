@@ -11,6 +11,9 @@
         },
         "drupal/audiofield": {
             "D10 compatibility fixes": "https://www.drupal.org/files/issues/2026-11-11/3494200-40-audiofield-d11-compatibility.patch"
+        },
+        "drupal/core": {
+          "Issue #3612050 - ParamConverter backward compatibility fix": "https://www.drupal.org/files/issues/2026-08-12/3612050-paramconverter-invalid-argument-workaround.patch"
         }
     }
 }
